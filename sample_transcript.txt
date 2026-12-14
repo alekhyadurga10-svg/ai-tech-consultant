@@ -1,0 +1,8 @@
+Kickoff Call Notes - BrightLeaf Directory Portal
+Participants: Consultant, Priya (Client Ops Lead), Raj (Tech Lead)
+
+Priya: We want to launch a member directory portal with search, filters by city and category, and paid featured listings via Stripe.
+Consultant: For Phase 1, we can build the portal, CSV bulk import for existing 1,200 members, and Stripe checkout for featured slots.
+Raj: Our current member database is in a MySQL dump. We haven't decided yet whether we will migrate to Postgres or keep MySQL.
+Priya: Target launch is in 6 weeks, though marketing wants an early preview in week 4. Custom mobile apps are out of scope for now.
+Consultant: Let's flag the database choice and exact Stripe webhook/refund rules as open items before finalizing the contract.
